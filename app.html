@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Management</title>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎭 Event Management System</h1>
+            <div class="user">
+                Welcome, Guest
+            </div>
+        </div>
+
+        <div class="hero">
+            <h2>Discover Amazing Events</h2>
+            <div class="search-box">
+                <input type="text" placeholder="Search events...">
+                <select>
+                    <option>All Categories</option>
+                    <option>Concerts</option>
+                    <option>Sports</option>
+                    <option>Theater</option>
+                    <option>Workshops</option>
+                </select>
+                <input type="date">
+                <button>Find Events</button>
+            </div>
+        </div>
+
+        <!-- Events Grid -->
+        <div class="events">
+            <h3>Featured Events</h3>
+            <div class="event-list">
+                <div class="event-card">
+                    <div class="event-image">
+                        <img src="https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?w=300&h=200&fit=crop">
+                        <span class="category concert">Concert</span>
+                    </div>
+                    <div class="event-info">
+                        <h4>Summer Music Festival</h4>
+                        <p>📍 Central Park, New York</p>
+                        <p>📅 June 15, 2024 | 6:00 PM</p>
+                        <div class="price">$75</div>
+                        <div class="tickets">
+                            <span>Tickets left: 150</span>
+                            <button class="book-btn">Book Tickets</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <div class="event-image">
+                        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=300&h=200&fit=crop">
+                        <span class="category sports">Sports</span>
+                    </div>
+                    <div class="event-info">
+                        <h4>Basketball Championship</h4>
+                        <p>📍 Madison Square Garden</p>
+                        <p>📅 June 20, 2024 | 7:30 PM</p>
+                        <div class="price">$120</div>
+                        <div class="tickets">
+                            <span>Tickets left: 45</span>
+                            <button class="book-btn">Book Tickets</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <div class="event-image">
+                        <img src="https://images.unsplash.com/photo-1492684223066-dd23140edf6d?w=300&h=200&fit=crop">
+                        <span class="category theater">Theater</span>
+                    </div>
+                    <div class="event-info">
+                        <h4>Broadway Musical</h4>
+                        <p>📍 Broadway Theater</p>
+                        <p>📅 June 25, 2024 | 8:00 PM</p>
+                        <div class="price">$95</div>
+                        <div class="tickets">
+                            <span>Tickets left: 28</span>
+                            <button class="book-btn">Book Tickets</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="booking">
+            <h3>Book Your Tickets</h3>
+            <div class="booking-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="Enter your name">
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" placeholder="Enter your email">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Select Event</label>
+                        <select>
+                            <option>Summer Music Festival - $75</option>
+                            <option>Basketball Championship - $120</option>
+                            <option>Broadway Musical - $95</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Number of Tickets</label>
+                        <select>
+                            <option>1 Ticket</option>
+                            <option>2 Tickets</option>
+                            <option>3 Tickets</option>
+                            <option>4 Tickets</option>
+                            <option>5+ Tickets</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Payment Method</label>
+                    <div class="payment-options">
+                        <label class="payment-option">
+                            <input type="radio" name="payment"> Credit Card
+                        </label>
+                        <label class="payment-option">
+                            <input type="radio" name="payment"> PayPal
+                        </label>
+                    </div>
+                </div>
+                <button class="submit-btn">Confirm Booking</button>
+            </div>
+        </div>
+
+        <div class="my-bookings">
+            <h3>My Bookings</h3>
+            <div class="bookings-list">
+                <div class="booking-item">
+                    <div class="booking-header">
+                        <h4>Summer Music Festival</h4>
+                        <span class="status confirmed">Confirmed</span>
+                    </div>
+                    <p>Booking ID: EVT-2024-001</p>
+                    <p>Date: June 15, 2024 | 6:00 PM</p>
+                    <p>Tickets: 2 | Total: $150</p>
+                </div>
+                <div class="booking-item">
+                    <div class="booking-header">
+                        <h4>Basketball Championship</h4>
+                        <span class="status pending">Pending</span>
+                    </div>
+                    <p>Booking ID: EVT-2024-002</p>
+                    <p>Date: June 20, 2024 | 7:30 PM</p>
+                    <p>Tickets: 4 | Total: $480</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>© 2026 Event Management System | Book Your Experience</p>
+        </div>
+    </div>
+</body>
+</html>
